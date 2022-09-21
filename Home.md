@@ -6,7 +6,10 @@ See the app mockup here:
 
 Team members: Adrianna McKeown, Kristin Pflug, Vidit Sethi, Kailash Chivhe
 
-## Design and Implementaion
-Firebase Authentication was implemented to handle user login and registration. We decided on the email and password authentication method for simplicity. Firebase Firestore was used to manage the game data and signaling between the different players [db schema data]
+# Design and Implementaion
+User login and registration is handled using Firebase Authentication built-in features. We decided on the email and password authentication method for simplicity. Firebase Firestore was used to manage the game data and signaling between the different players [db schema data]
+
+### Firebase Cloud Functions
+
 
 
