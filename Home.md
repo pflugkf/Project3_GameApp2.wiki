@@ -6,7 +6,7 @@ See the app mockup here:
 
 Team members: Adrianna McKeown, Kristin Pflug, Vidit Sethi, Kailash Chivhe
 
-## Design and Implementaion
+## **Design and Implementation**
 ### **Firebase Authentication**
 User login and registration is handled using Firebase Authentication built-in features. We decided on the email and password authentication method for simplicity.
 
