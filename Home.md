@@ -10,7 +10,7 @@ Team members: Adrianna McKeown, Kristin Pflug, Vidit Sethi, Kailash Chivhe
 ### Firebase Authentication
 User login and registration is handled using Firebase Authentication built-in features. We decided on the email and password authentication method for simplicity. 
 
-### Firebase Firestore 
+#### Firebase Firestore 
 Firebase Firestore was used to manage the game data and signaling between the different players [db schema data]
 
 ### Firebase Cloud Functions
